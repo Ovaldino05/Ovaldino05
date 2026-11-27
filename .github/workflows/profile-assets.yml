@@ -28,6 +28,9 @@ jobs:
         with:
           node-version: 22
 
+      # Create dist/ as the runner user before Docker-based actions write into it
+      - run: mkdir -p dist
+
       - name: Contribution snake
         uses: Platane/snk@v3
         with:
