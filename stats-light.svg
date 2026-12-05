@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="st">
+  <title id="st">Live impact for Ovaldino05: Contributions (last year) 31, Public repositories 3, Stars earned 0, Merged PRs to other projects 0, npm downloads (last month) pending, Followers 0</title>
+  <defs><linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient></defs>
+  <rect x=".5" y=".5" width="1199" height="329" rx="20" fill="#FFFFFF" stroke="#D9DEE8"/>
+  <text x="32" y="46" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="13" letter-spacing="3" fill="#4B5563">LIVE IMPACT  ·  REAL DATA</text>
+  <g transform="translate(32,72)">
+    <rect width="360" height="92" rx="14" fill="#F5F7FB" stroke="#D9DEE8"/>
+    <text x="20" y="52" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="700" fill="url(#a)">31</text>
+    <text x="20" y="76" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="13" fill="#4B5563">Contributions (last year)</text>
+  </g>
+  <g transform="translate(408,72)">
+    <rect width="360" height="92" rx="14" fill="#F5F7FB" stroke="#D9DEE8"/>
+    <text x="20" y="52" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="700" fill="url(#a)">3</text>
+    <text x="20" y="76" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="13" fill="#4B5563">Public repositories</text>
+  </g>
+  <g transform="translate(784,72)">
+    <rect width="360" height="92" rx="14" fill="#F5F7FB" stroke="#D9DEE8"/>
+    <text x="20" y="52" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="700" fill="url(#a)">0</text>
+    <text x="20" y="76" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="13" fill="#4B5563">Stars earned</text>
+  </g>
+  <g transform="translate(32,180)">
+    <rect width="360" height="92" rx="14" fill="#F5F7FB" stroke="#D9DEE8"/>
+    <text x="20" y="52" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="700" fill="url(#a)">0</text>
+    <text x="20" y="76" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="13" fill="#4B5563">Merged PRs to other projects</text>
+  </g>
+  <g transform="translate(408,180)">
+    <rect width="360" height="92" rx="14" fill="#F5F7FB" stroke="#D9DEE8"/>
+    <text x="20" y="52" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="700" fill="#4B5563">pending</text>
+    <text x="20" y="76" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="13" fill="#4B5563">npm downloads (last month)</text>
+  </g>
+  <g transform="translate(784,180)">
+    <rect width="360" height="92" rx="14" fill="#F5F7FB" stroke="#D9DEE8"/>
+    <text x="20" y="52" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="700" fill="url(#a)">0</text>
+    <text x="20" y="76" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="13" fill="#4B5563">Followers</text>
+  </g>
+  <text x="32" y="310" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#4B5563">Source: GitHub GraphQL API and npm registry · updated 2026-12-05 14:27 UTC</text>
+</svg>
